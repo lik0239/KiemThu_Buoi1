@@ -1,0 +1,646 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\playwright.config.js",
+    "rootDir": "D:/KiemThuPhanMem/HocGhep/automation-hcmunre/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/KiemThuPhanMem/HocGhep/automation-hcmunre/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/KiemThuPhanMem/HocGhep/automation-hcmunre/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\tests",
+        "snapshotDir": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "channel": "chrome",
+          "headless": true,
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "ignoreHTTPSErrors": true,
+          "screenshot": "on",
+          "trace": "retain-on-failure",
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "hcmunre.spec.js",
+      "file": "hcmunre.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Kiểm thử tự động trang Trung tâm Dữ liệu, Truyền thông và Thư viện - HCMUNRE",
+          "file": "hcmunre.spec.js",
+          "line": 13,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC_01 [P1]: Kiểm tra liên kết \"Tra cứu thư viện\" (mở tab mới & tải trang đích)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10804,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_01] href = http://lib.hcmunre.edu.vn/opac/\n"
+                        },
+                        {
+                          "text": "[TC_01] Tab mới URL=https://lib.hcmunre.edu.vn/default.aspx | Title=\"Thư viện Trường Đại học Tài nguyên và Môi trường TP. Hồ Chí Minh\" | Status=200 | Error=null\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:35:30.767Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-2e0d9--mở-tab-mới-tải-trang-đích-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-d6c3bd30a29d5f7bd871",
+              "file": "hcmunre.spec.js",
+              "line": 20,
+              "column": 3
+            },
+            {
+              "title": "TC_02 [P1]: Kiểm tra chức năng Tìm kiếm bài viết (\"Kho sách miễn phí\" & \"KH&CN\")",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4096,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_02] Keyword=\"Kho sách miễn phí\" | URL=https://hcmunre.edu.vn/?s=Kho+s%C3%A1ch+mi%E1%BB%85n+ph%C3%AD | Found text length=2561\n"
+                        },
+                        {
+                          "text": "[TC_02] Keyword=\"KH&CN\" | URL=https://hcmunre.edu.vn/?s=KH%26CN | Found text length=418\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:35:42.026Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-bb470-ết-Kho-sách-miễn-phí-KH-CN-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-d664013d0b53e2bd6790",
+              "file": "hcmunre.spec.js",
+              "line": 59,
+              "column": 3
+            },
+            {
+              "title": "TC_03 [P1]: Kiểm tra mục \"Tin tức – Thông báo\" (bài viết đầu tiên) & nút \"Xem tất cả (75)\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2393,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_03] Bài viết đầu tiên: \"04/08/2026 Tổng hợp nghiên cứu đa ngành (General Research Platforms)\" -> https://hcmunre.edu.vn/tong-hop-nghien-cuu-da-nganh-general-research-platforms/\n"
+                        },
+                        {
+                          "text": "[TC_03] Tiêu đề trang chi tiết: \"Tổng hợp nghiên cứu đa ngành (General Research Platforms)\"\n"
+                        },
+                        {
+                          "text": "[TC_03] Nút xem tất cả: \"Xem tất cả (75)\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:35:46.126Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-4d1df-đầu-tiên-nút-Xem-tất-cả-75-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-74b085e790cbabce01e6",
+              "file": "hcmunre.spec.js",
+              "line": 91,
+              "column": 3
+            },
+            {
+              "title": "TC_04 [P2]: Kiểm tra chuyển đổi ngôn ngữ VI / EN & không vỡ layout",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4696,
+                      "error": {
+                        "message": "Error: Khi chọn EN tại trang Trung tâm, hệ thống chuyển hướng về trang chủ (https://hcmunre.edu.vn/en/) thay vì bản tiếng Anh của trang Trung tâm\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: Khi chọn EN tại trang Trung tâm, hệ thống chuyển hướng về trang chủ (https://hcmunre.edu.vn/en/) thay vì bản tiếng Anh của trang Trung tâm\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\tests\\hcmunre.spec.js:157:7",
+                        "location": {
+                          "file": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\tests\\hcmunre.spec.js",
+                          "column": 7,
+                          "line": 157
+                        },
+                        "snippet": " \u001b[90m 155 |\u001b[39m       isUnitPageTranslated\u001b[33m,\u001b[39m\n \u001b[90m 156 |\u001b[39m       \u001b[32m`Khi chọn EN tại trang Trung tâm, hệ thống chuyển hướng về trang chủ (${currentUrl}) thay vì bản tiếng Anh của trang Trung tâm`\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 157 |\u001b[39m     )\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 158 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 159 |\u001b[39m\n \u001b[90m 160 |\u001b[39m   test(\u001b[32m'TC_05 [P3]: Kiểm tra thông tin Liên hệ (A203, 236B Lê Văn Sỹ) & trạng thái mục đang xây dựng'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\tests\\hcmunre.spec.js",
+                            "column": 7,
+                            "line": 157
+                          },
+                          "message": "Error: Khi chọn EN tại trang Trung tâm, hệ thống chuyển hướng về trang chủ (https://hcmunre.edu.vn/en/) thay vì bản tiếng Anh của trang Trung tâm\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  155 |       isUnitPageTranslated,\n  156 |       `Khi chọn EN tại trang Trung tâm, hệ thống chuyển hướng về trang chủ (${currentUrl}) thay vì bản tiếng Anh của trang Trung tâm`\n> 157 |     ).toBe(true);\n      |       ^\n  158 |   });\n  159 |\n  160 |   test('TC_05 [P3]: Kiểm tra thông tin Liên hệ (A203, 236B Lê Văn Sỹ) & trạng thái mục đang xây dựng', async ({ page }) => {\n    at D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\tests\\hcmunre.spec.js:157:7"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "[TC_04] EN href = https://hcmunre.edu.vn/en/\n"
+                        },
+                        {
+                          "text": "[TC_04] URL=https://hcmunre.edu.vn/en/ | lang=en-US | overflow=false | header=\"Prospective Students International Students Alumni VI EN HO CHI MINH CITY UNIVERSITY OF NATURAL RESOURCES AND ENVIRONMEN\"\n"
+                        },
+                        {
+                          "text": "[TC_04] Giữ đúng trang đơn vị sau khi đổi sang EN: false\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:35:48.524Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-99296-n-ngữ-VI-EN-không-vỡ-layout\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-99296-n-ngữ-VI-EN-không-vỡ-layout\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-99296-n-ngữ-VI-EN-không-vỡ-layout\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\tests\\hcmunre.spec.js",
+                        "column": 7,
+                        "line": 157
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-fb06dcc49beb00ef83f8",
+              "file": "hcmunre.spec.js",
+              "line": 129,
+              "column": 3
+            },
+            {
+              "title": "TC_05 [P3]: Kiểm tra thông tin Liên hệ (A203, 236B Lê Văn Sỹ) & trạng thái mục đang xây dựng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1915,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_05] Giới thiệu đang xây dựng: true\n"
+                        },
+                        {
+                          "text": "[TC_05] Chức năng - nhiệm vụ chờ xác nhận: true\n"
+                        },
+                        {
+                          "text": "[TC_05] Lãnh đạo đơn vị đang xây dựng: true\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:35:54.213Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-9f4f3-rạng-thái-mục-đang-xây-dựng\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-6af351beea4656c768ff",
+              "file": "hcmunre.spec.js",
+              "line": 160,
+              "column": 3
+            },
+            {
+              "title": "TC_06 [P1 - Negative]: Kiểm tra tìm kiếm với từ khóa không tồn tại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1627,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_06] Status=200 | Snippet=\"Kết quả tìm kiếm cho: “xyz_khong_ton_tai_99999” Tìm kiếm Tìm Chưa có nội dung phù hợp. Bạn thử tìm kiếm với từ khoá khác. Tìm kiếm Tìm\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:35:56.463Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-cf450-m-với-từ-khóa-không-tồn-tại\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-c3dcd3782912ed0a3699",
+              "file": "hcmunre.spec.js",
+              "line": 182,
+              "column": 3
+            },
+            {
+              "title": "TC_07 [P2]: Kiểm tra liên kết \"Cổng thông tin sinh viên\" & \"Cổng thông tin đào tạo\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3092,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_07] SV=https://huongnghiep.hcmunre.edu.vn/ | DT=https://daotao.hcmunre.edu.vn/\n"
+                        },
+                        {
+                          "text": "[TC_07] Status SV=200 | Status DT=200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:35:58.095Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-c7382-iên-Cổng-thông-tin-đào-tạo-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-4e361f985a7916dfe30f",
+              "file": "hcmunre.spec.js",
+              "line": 204,
+              "column": 3
+            },
+            {
+              "title": "TC_08 [P2]: Kiểm tra thanh điều hướng chính & tiêu đề trang Trung tâm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3339,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_08] Số liên kết trong Header: 92\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:36:01.190Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-29c77-ính-tiêu-đề-trang-Trung-tâm\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-217805a6a2fa91227285",
+              "file": "hcmunre.spec.js",
+              "line": 224,
+              "column": 3
+            },
+            {
+              "title": "TC_09 [P3]: Kiểm tra khu vực \"Đối tác – Nhà tài trợ\" & hình ảnh không bị lỗi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3357,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_09] Link đối tác: https://hcmunre.edu.vn/doi-tac-nha-tai-tro/\n"
+                        },
+                        {
+                          "text": "[TC_09] Số ảnh lỗi (broken images): 0 []\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:36:04.533Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-46745-i-trợ-hình-ảnh-không-bị-lỗi\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-a4defb0c2aa4508e3ea1",
+              "file": "hcmunre.spec.js",
+              "line": 240,
+              "column": 3
+            },
+            {
+              "title": "TC_10 [P3]: Kiểm tra Footer & các nút liên hệ nhanh (Gọi / Zalo / Email)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1171,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[TC_10] Tel: tel:02838443006\n"
+                        },
+                        {
+                          "text": "[TC_10] Zalo: https://zalo.me/0838443006\n"
+                        },
+                        {
+                          "text": "[TC_10] Mail: mailto:info@hcmunre.edu.vn\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T03:36:07.893Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\KiemThuPhanMem\\HocGhep\\automation-hcmunre\\test-results\\hcmunre-Kiểm-thử-tự-động-t-f43f7-ên-hệ-nhanh-Gọi-Zalo-Email-\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fc91f6c0538ad4e9f9e-4d44d024769cf53df0db",
+              "file": "hcmunre.spec.js",
+              "line": 266,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-30T03:35:29.973Z",
+    "duration": 39319.901000000005,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
